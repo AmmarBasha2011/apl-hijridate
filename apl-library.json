@@ -1,0 +1,20 @@
+{
+  "name": "hijridate",
+  "package": "hijridate",
+  "version": "1.0.0",
+  "title": "مكتبة hijridate — مكتبة hijridate للغة APL للغة APL",
+  "description": "مكتبة hijridate للغة APL. كلمات عربية للغة APL تلف حزمة hijridate.",
+  "entry": "hijridate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hijridate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hijridate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hijridate"
+}
