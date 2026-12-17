@@ -24,10 +24,12 @@ pip install hijridate
 
 ## الكلمات اللي بتضيفها
 
-**38 عنصراً عربياً** (الدوال: 37، الثوابت: 1).
+**45 عنصراً عربياً** (الدوال: 43، الثوابت: 2).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
+الأسماء القصيرة `هجري_اليوم`، `هجري_من_ميلادي`، `ميلادي_من_هجري`، `نسّق_هجري`، `اسم_شهر_هجري`، `عدد_ايام_شهر_هجري`، و`مدى_ام_القرى` مختصرات على نفس الدوال اللي تحت.
+
 | `هيجريدات_كونفيرت_جريجوريان` | `hijridate.convert.Gregorian` | دالة |
 | `هيجريدات_كونفيرت_جريجوريان_إلى_جوليان` | `hijridate.convert.Gregorian.to_julian` | دالة |
 | `هيجريدات_كونفيرت_جريجوريان_إلى_هيجري` | `hijridate.convert.Gregorian.to_hijri` | دالة |
@@ -66,3 +68,10 @@ pip install hijridate
 | `هيجريدات_هيلبيرس_جدن_إلى_رجد` | `hijridate.helpers.jdn_to_rjd` | دالة |
 | `هيجريدات_هيلبيرس_رجد_إلى_جدن` | `hijridate.helpers.rjd_to_jdn` | دالة |
 | `هيجريدات_ومالكورا_HIJRI_وفسيت` | `hijridate.ummalqura.HIJRI_OFFSET` | ثابت |
+| `هجري_اليوم` | `hijridate.convert.Hijri.today` | دالة |
+| `هجري_من_ميلادي` | `hijridate.convert.Gregorian.to_hijri` | دالة |
+| `ميلادي_من_هجري` | `hijridate.convert.Hijri.to_gregorian` | دالة |
+| `نسّق_هجري` | `hijridate.convert.Hijri.dmyformat` | دالة |
+| `اسم_شهر_هجري` | `hijridate.convert.Hijri.month_name` | دالة |
+| `عدد_ايام_شهر_هجري` | `hijridate.convert.Hijri.month_length` | دالة |
+| `مدى_ام_القرى` | `hijridate.ummalqura.HIJRI_RANGE` | ثابت |
