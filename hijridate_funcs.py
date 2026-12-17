@@ -46,10 +46,18 @@ HIJRIDATE_FUNCS = {
     "هيجريدات_هيلبيرس_جدن_إلى_ترتيبي": "hijridate.helpers.jdn_to_ordinal",
     "هيجريدات_هيلبيرس_جدن_إلى_رجد": "hijridate.helpers.jdn_to_rjd",
     "هيجريدات_هيلبيرس_رجد_إلى_جدن": "hijridate.helpers.rjd_to_jdn",
+    # أسماء مختصرة كانت في مكتبة hijri، اتنقلت هنا على نفس دوال hijridate.
+    "هجري_اليوم": "hijridate.convert.Hijri.today",
+    "هجري_من_ميلادي": "hijridate.convert.Gregorian.to_hijri",
+    "ميلادي_من_هجري": "hijridate.convert.Hijri.to_gregorian",
+    "نسّق_هجري": "hijridate.convert.Hijri.dmyformat",
+    "اسم_شهر_هجري": "hijridate.convert.Hijri.month_name",
+    "عدد_ايام_شهر_هجري": "hijridate.convert.Hijri.month_length",
 }
 
 HIJRIDATE_CONSTS = {
     "هيجريدات_ومالكورا_HIJRI_وفسيت": "hijridate.ummalqura.HIJRI_OFFSET",
+    "مدى_ام_القرى": "hijridate.ummalqura.HIJRI_RANGE",
 }
 
 IMPORT_MODULES = ['hijridate', 'hijridate.convert', 'hijridate.helpers', 'hijridate.locales', 'hijridate.ummalqura']
